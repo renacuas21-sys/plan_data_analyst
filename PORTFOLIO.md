@@ -103,7 +103,7 @@ Pending final portfolio documentation.
 | 01 | Comercializadora Horizonte | Developed |
 | 02 | Grupo Nova — FP&A | Developed |
 | 03 | [Corporate Financial Modeling](unidad_11_preparacion_profesional/portfolio/03_corporate_financial_modeling/README.md) | Developed |
-| 04 | Corporate Financial Performance | Planned |
+| 04 | [Corporate Financial Performance](unidad_11_preparacion_profesional/portfolio/04_corporate_financial_performance/README.md) | Developed |
 | 05 | Financial Forecasting | Planned |
 | 06 | Budget & Variance Analysis | Planned |
 | 07 | Advanced SQL Analytics | Planned |
