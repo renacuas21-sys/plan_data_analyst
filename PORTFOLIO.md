@@ -1,6 +1,7 @@
 # Finance & Business Analytics Portfolio
 
-| 03 | [Corporate Financial Modeling](unidad_11_preparacion_profesional/portfolio/03_corporate_financial_modeling/README.md) | Developed |
+## Professional Profile
+
 Finance and banking professional with over 15 years of experience in financial services, commercial management, business performance and team leadership.
 
 Combining financial expertise and business management experience with data analytics, business intelligence, financial modeling and reporting automation.
@@ -101,7 +102,7 @@ Pending final portfolio documentation.
 |---|---|---|
 | 01 | Comercializadora Horizonte | Developed |
 | 02 | Grupo Nova — FP&A | Developed |
-| 03 | Corporate Financial Modeling | Planned |
+| 03 | [Corporate Financial Modeling](unidad_11_preparacion_profesional/portfolio/03_corporate_financial_modeling/README.md) | Developed |
 | 04 | Corporate Financial Performance | Planned |
 | 05 | Financial Forecasting | Planned |
 | 06 | Budget & Variance Analysis | Planned |
