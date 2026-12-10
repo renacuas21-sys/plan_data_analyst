@@ -110,7 +110,7 @@ Pending final portfolio documentation.
 | 08 | [Financial Reporting Automation](unidad_11_preparacion_profesional/portfolio/08_financial_reporting_automation/README.md) | Developed |
 | 09 | [Credit Risk Analysis](unidad_11_preparacion_profesional/portfolio/09_credit_risk_analysis/README.md) | Developed |
 | 10 | [Executive BI Dashboard](unidad_11_preparacion_profesional/portfolio/10_executive_bi_dashboard/README.md) | Developed |
-| 11 | Supply Chain Analytics | Planned |
+| 11 | [Supply Chain Analytics](unidad_11_preparacion_profesional/portfolio/11_supply_chain_analytics/README.md) | Developed |
 | 12 | Statistical Business Analysis | Planned |
 
 ## Professional Approach
