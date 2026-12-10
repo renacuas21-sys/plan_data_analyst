@@ -105,7 +105,7 @@ Pending final portfolio documentation.
 | 03 | [Corporate Financial Modeling](unidad_11_preparacion_profesional/portfolio/03_corporate_financial_modeling/README.md) | Developed |
 | 04 | [Corporate Financial Performance](unidad_11_preparacion_profesional/portfolio/04_corporate_financial_performance/README.md) | Developed |
 | 05 | [Financial Forecasting](unidad_11_preparacion_profesional/portfolio/05_financial_forecasting/README.md) | Developed |
-| 06 | Budget & Variance Analysis | Planned |
+| 06 | [Budget & Variance Analysis](unidad_11_preparacion_profesional/portfolio/06_budget_variance_analysis/README.md) | Developed |
 | 07 | Advanced SQL Analytics | Planned |
 | 08 | Financial Reporting Automation | Planned |
 | 09 | Credit Risk Analysis | Planned |
