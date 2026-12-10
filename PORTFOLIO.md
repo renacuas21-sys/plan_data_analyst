@@ -108,7 +108,7 @@ Pending final portfolio documentation.
 | 06 | [Budget & Variance Analysis](unidad_11_preparacion_profesional/portfolio/06_budget_variance_analysis/README.md) | Developed |
 | 07 | [Advanced SQL Analytics](unidad_11_preparacion_profesional/portfolio/07_advanced_sql_analytics/README.md) | Developed |
 | 08 | [Financial Reporting Automation](unidad_11_preparacion_profesional/portfolio/08_financial_reporting_automation/README.md) | Developed |
-| 09 | Credit Risk Analysis | Planned |
+| 09 | [Credit Risk Analysis](unidad_11_preparacion_profesional/portfolio/09_credit_risk_analysis/README.md) | Developed |
 | 10 | Executive BI Dashboard | Planned |
 | 11 | Supply Chain Analytics | Planned |
 | 12 | Statistical Business Analysis | Planned |
